@@ -157,7 +157,7 @@ You can reset a day by setting its helper to an empty value, for example with a 
 
 ## Development
 
-See [CONTRIBUTING](CONTRIBUTING.md) for how to test changes next to the installed card and how releases are made.
+See [CONTRIBUTING](CONTRIBUTING.md) for the full workflow: branching, testing next to the installed card, and releasing.
 
 ## License
 
