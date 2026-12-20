@@ -3,6 +3,9 @@ node_modules/
 npm-debug.log
 yarn-error.log
 
+# Dev build (scripts/build-dev.mjs)
+build/
+
 # OS / editor
 .DS_Store
 .idea/
