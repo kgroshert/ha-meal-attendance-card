@@ -26,3 +26,5 @@ jobs:
         with:
           node-version: 20
       - run: node --check dist/ha-meal-attendance-card.js
+      - run: node scripts/build-dev.mjs
+      - run: node --check build/ha-meal-attendance-card-dev.js

@@ -155,6 +155,10 @@ Each helper holds a small JSON object keyed by meal, then by the person's object
 
 You can reset a day by setting its helper to an empty value, for example with a weekly automation.
 
+## Development
+
+See [CONTRIBUTING](CONTRIBUTING.md) for how to test changes next to the installed card and how releases are made.
+
 ## License
 
 [MIT](LICENSE)

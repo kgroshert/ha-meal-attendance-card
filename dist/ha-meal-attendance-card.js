@@ -1,3 +1,8 @@
+// scripts/build-dev.mjs rewrites these three lines for the dev build
+const CARD_VERSION = '1.4.0';
+const CARD_TYPE = 'meal-attendance-card';
+const CARD_NAME = 'Meal Attendance Card';
+
 class MealAttendanceCard extends HTMLElement {
   set hass(hass) {
     this._hass = hass;
@@ -14,7 +19,7 @@ class MealAttendanceCard extends HTMLElement {
       this.innerHTML = `
         <ha-card>
           <div class="card-content" style="padding: 12px 8px;"></div>
-          <div class="version-marker">v1.4 (Android Fix)</div>
+          <div class="version-marker">v${CARD_VERSION}</div>
         </ha-card>
         <style>
           .matrix { display: grid; gap: 4px 2px; align-items: center; }
@@ -266,16 +271,16 @@ class MealAttendanceCard extends HTMLElement {
   }
 }
 
-if (!customElements.get('meal-attendance-card')) {
-  customElements.define('meal-attendance-card', MealAttendanceCard);
+if (!customElements.get(CARD_TYPE)) {
+  customElements.define(CARD_TYPE, MealAttendanceCard);
 }
 
 // Register the card in the Lovelace card picker
 window.customCards = window.customCards || [];
-if (!window.customCards.some(card => card.type === 'meal-attendance-card')) {
+if (!window.customCards.some(card => card.type === CARD_TYPE)) {
   window.customCards.push({
-    type: 'meal-attendance-card',
-    name: 'Meal Attendance Card',
+    type: CARD_TYPE,
+    name: CARD_NAME,
     description: 'Weekly matrix where every household member votes whether they join breakfast and dinner.',
     documentationURL: 'https://github.com/kgroshert/ha-meal-attendance-card',
   });

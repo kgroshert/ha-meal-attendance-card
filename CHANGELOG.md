@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The label in the card's corner now shows the exact release version.
+- Added a dev build that runs next to the installed card, see [CONTRIBUTING](CONTRIBUTING.md).
+
 ## 1.4.0 – Android Fix (2026-11-07)
 
 First public release.
